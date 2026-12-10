@@ -1,0 +1,12 @@
+{
+  "app": "kiloherzfm",
+  "name": "Kiloherz FM",
+  "version": "0.7.5",
+  "tag": "kiloherzfm-v0.7.5",
+  "commit": "c54368c23b367bf74ea98fae4b12fbff42681faf",
+  "published": "2026-12-10T21:06:14.728Z",
+  "notes": "https://github.com/Tunefish92/Private-Repo-Releases/releases/tag/kiloherzfm-v0.7.5",
+  "apk": {"name":"KiloherzFM-0.7.5.apk","url":"https://github.com/Tunefish92/Private-Repo-Releases/releases/download/kiloherzfm-v0.7.5/KiloherzFM-0.7.5.apk","size":6655447,"sha256":"9522ed0a3a15e63cb641c77814674a28666bc9eb398605007b0308ac3144c9ae","code":37},
+  "server": {"name":"kiloherzfm-images-0.7.5.tar.gz","url":"https://github.com/Tunefish92/Private-Repo-Releases/releases/download/kiloherzfm-v0.7.5/kiloherzfm-images-0.7.5.tar.gz","size":102547402,"sha256":"a77257b3fed05ff0b47b0c7b7af9e435043bda44cff969dfed400ff1407b01ca"},
+  "install": {"name":"install.sh","url":"https://github.com/Tunefish92/Private-Repo-Releases/releases/download/kiloherzfm-v0.7.5/install.sh","size":22729,"sha256":"1643c1ba09e313c32f01a91a4e9b4bc903d648d4501599ace810d50f7b8c670d"}
+}
