@@ -33,11 +33,12 @@ All files are on the [releases page](https://github.com/Tunefish92/Private-Repo-
 
 ## Server on Unraid
 
-In the Unraid terminal (the `>_` icon top right):
+In the Unraid terminal (the `>_` icon top right). `install.sh` can live in any folder; these commands use
+`/mnt/user/appdata/kiloherzfm-install`:
 
 ```bash
-mkdir -p /mnt/user/filesharing/unraid-share/kiloherzfm
-cd /mnt/user/filesharing/unraid-share/kiloherzfm
+mkdir -p /mnt/user/appdata/kiloherzfm-install
+cd /mnt/user/appdata/kiloherzfm-install
 curl -fsSLO https://raw.githubusercontent.com/Tunefish92/Private-Repo-Releases/main/kiloherzfm/install.sh
 bash install.sh
 ```
@@ -49,7 +50,7 @@ The script downloads the newest server images, checks them, and starts Kiloherz 
 **Update:**
 
 ```bash
-bash /mnt/user/filesharing/unraid-share/kiloherzfm/install.sh update
+bash /mnt/user/appdata/kiloherzfm-install/install.sh update
 ```
 
 It first replaces itself with the newest `install.sh`, downloads the newest images (nothing stops while it
