@@ -9,6 +9,7 @@ private repository; its build publishes every release here.
 | App | What it is | Newest release | Downloads |
 |---|---|---|---|
 | **[Kiloherz FM](kiloherzfm/)** | Web radio and public-domain audiobooks for phone, desktop and TV, self-hosted | [![Kiloherz FM](https://img.shields.io/github/v/release/Tunefish92/Private-Repo-Releases?filter=kiloherzfm-*&label=&color=6c5ce7)](https://github.com/Tunefish92/Private-Repo-Releases/releases?q=kiloherzfm&expanded=true) | Android / Android TV app, server for Unraid |
+| **[Chanvas](chanvas/)** | Read-only reader for 4chan boards with gallery, swipe viewer, filters and favourites; not affiliated with 4chan | [![Chanvas](https://img.shields.io/github/v/release/Tunefish92/Private-Repo-Releases?filter=chanvas-*&label=&color=1f9d63)](https://github.com/Tunefish92/Private-Repo-Releases/releases?q=chanvas&expanded=true) | Android app |
 
 ## How it is laid out
 
