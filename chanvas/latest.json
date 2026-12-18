@@ -1,10 +1,10 @@
 {
   "app": "chanvas",
   "name": "Chanvas",
-  "version": "0.5.1",
-  "tag": "chanvas-v0.5.1",
-  "commit": "f2e8937644012380e3fd1decdb6a6a41597f37c9",
-  "published": "2026-12-16T17:40:44.697Z",
-  "notes": "https://github.com/Tunefish92/Private-Repo-Releases/releases/tag/chanvas-v0.5.1",
-  "apk": {"name":"Chanvas-0.5.1.apk","url":"https://github.com/Tunefish92/Private-Repo-Releases/releases/download/chanvas-v0.5.1/Chanvas-0.5.1.apk","size":3843822,"sha256":"7635803b0a6a12745e06e181c6e47b14a22b9889894985896804ed14764406d1","code":7}
+  "version": "0.6.0",
+  "tag": "chanvas-v0.6.0",
+  "commit": "eee3fff514e5e4f82a634ef5017c2e390ddc623e",
+  "published": "2026-12-18T17:48:34.497Z",
+  "notes": "https://github.com/Tunefish92/Private-Repo-Releases/releases/tag/chanvas-v0.6.0",
+  "apk": {"name":"Chanvas-0.6.0.apk","url":"https://github.com/Tunefish92/Private-Repo-Releases/releases/download/chanvas-v0.6.0/Chanvas-0.6.0.apk","size":3844346,"sha256":"485320faa3abbcc56b220ae08062048f511df4ab0eebad2bfc597d75400ae5e5","code":9}
 }
