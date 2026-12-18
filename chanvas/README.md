@@ -9,8 +9,9 @@ comes from 4chan's public API, and every board and thread links back to 4chan.or
 - **Your boards**, added in Settings by their name (`g` or `/g/`), each as a tab of its own colour. Threads with the
   newest post first, two to a row, the board's archive in the same list and clearly marked.
 - **A filter and favourites for each board**: titles that hide a thread, and titles that keep it at the top.
-- **Gallery and viewer**: a thread opens as a grid of its files, the newest first; the viewer fills the app, swipes
-  sideways and up or down in the same order, zooms, has a strip of thumbnails and its own video player.
+- **Gallery and viewer**: a thread opens as a grid of its files in full resolution, the newest first, in three sizes:
+  three or two to a row, or whole pictures one to a row. The viewer fills the app, swipes sideways and up or down in
+  the same order, zooms, has a strip of thumbnails and its own video player.
 - **Saving**: a long press on a file downloads it into `Download/Chanvas`, opens the original, copies its link or
   shares it.
 - **Polite to 4chan**: at most one request a second, and threads refreshed at most every ten seconds, as 4chan's
