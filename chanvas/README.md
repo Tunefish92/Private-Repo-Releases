@@ -9,6 +9,7 @@ comes from 4chan's public API, and every board and thread links back to 4chan.or
 - **Your boards**, added in Settings by their name (`g` or `/g/`), each as a tab of its own colour. Threads with the
   newest post first, two to a row, the board's archive in the same list and clearly marked.
 - **A filter and favourites for each board**: titles that hide a thread, and titles that keep it at the top.
+- **Pictures in full**: every picture in a post is the file itself in full resolution, as wide as the post.
 - **Gallery and viewer**: a thread opens as a grid of its files in full resolution, the newest first, in three sizes:
   three or two to a row, or whole pictures one to a row. The viewer fills the app, swipes sideways and up or down in
   the same order, zooms, has a strip of thumbnails and its own video player.
